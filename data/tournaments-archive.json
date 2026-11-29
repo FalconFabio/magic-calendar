@@ -9513,6 +9513,21 @@
     },
     {
       "start_date": "2026-11-16",
+      "end_date": "2026-11-28",
+      "title": "DLT Golden Nine - Stop 2, Season 2026/27",
+      "organizer": "WPA",
+      "tour": "WPA Calendar",
+      "location": null,
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": "golden-9",
+      "event_id": "4839c447758f9e7c28e01c454d6797d0820bf7b2",
+      "source": "WPA official calendar (Teamup)",
+      "source_url": "https://teamup.com/ksn9rgyj4qdve54a41/events/2171811822"
+    },
+    {
+      "start_date": "2026-11-16",
       "end_date": "2026-11-20",
       "title": "Oceania Heyball Open",
       "organizer": "WPA",
