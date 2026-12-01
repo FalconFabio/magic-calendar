@@ -9662,6 +9662,36 @@
       "source_url": "https://teamup.com/ksn9rgyj4qdve54a41/events/1910758577"
     },
     {
+      "start_date": "2026-11-27",
+      "end_date": "2026-11-30",
+      "title": "Mosconi Cup",
+      "organizer": "Matchroom",
+      "tour": "WNT (Invitational)",
+      "location": "Caribe Royale Resort, Orlando, Florida, USA",
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": null,
+      "event_id": "0700c6f382c87c4895e8a20a32afc84ef58146b1",
+      "source": "Matchroom schedule",
+      "source_url": "https://worldnineballtour.com/events/mosconi-cup/"
+    },
+    {
+      "start_date": "2026-11-27",
+      "end_date": "2026-11-30",
+      "title": "Mosconi Cup",
+      "organizer": "WPA",
+      "tour": "WPA Calendar",
+      "location": "Orlando FL (USA)",
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": "9-ball",
+      "event_id": "1e16d04730fcb62ca05981912d300ba3ccd66e8a",
+      "source": "WPA official calendar (Teamup)",
+      "source_url": "https://teamup.com/ksn9rgyj4qdve54a41/events/2034259678"
+    },
+    {
       "start_date": "2026-11-28",
       "end_date": "2026-11-29",
       "title": "EPBF Sanctioned Mezz Scandinavian 10-Ball Masters (2026.001)",

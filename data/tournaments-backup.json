@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "sha256": "09d78e2c19404bf0ddb6b6339a209791925313ceca20e82dab8726e2e6b4bc63",
+  "sha256": "db94f29a75250b86ec099bda2d61ad2be1a35db8d158e68d7e32c9dbb70adefe",
   "events": [
     {
       "start_date": "2021-04-16",
@@ -9933,6 +9933,21 @@
       "source_url": "https://teamup.com/ksn9rgyj4qdve54a41/events/2106181979"
     },
     {
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-09",
+      "title": "WNT NXTGEN Taipei 2027",
+      "organizer": "Matchroom",
+      "tour": "WNT (Junior)",
+      "location": "Songshan Cultural and Creative Park, Chinese Taipei",
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": null,
+      "event_id": "5241709fca3a3912a5ecaff6f6d6224ee1e398e0",
+      "source": "Matchroom schedule",
+      "source_url": "https://worldnineballtour.com/events/wnt-nxtgen-taipei-2027/"
+    },
+    {
       "start_date": "2027-01-12",
       "end_date": "2027-01-14",
       "title": "World Pool Masters",
@@ -10426,6 +10441,21 @@
       "event_id": "79681dda21c53d6340b852bc3eef0f18c0346d73",
       "source": "WPA official calendar (Teamup)",
       "source_url": "https://teamup.com/ksn9rgyj4qdve54a41/events/2194861549"
+    },
+    {
+      "start_date": "2027-04-19",
+      "end_date": "2027-04-24",
+      "title": "World Cup of Pool 2027",
+      "organizer": "WPA",
+      "tour": "WPA Calendar",
+      "location": "Orlando, FL (USA)",
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": "9-ball",
+      "event_id": "d59ad1201b62041cc30fa0537e17865aeb260be8",
+      "source": "WPA official calendar (Teamup)",
+      "source_url": "https://teamup.com/ksn9rgyj4qdve54a41/events/2214956595"
     },
     {
       "start_date": "2027-04-20",
