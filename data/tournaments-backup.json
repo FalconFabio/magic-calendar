@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "sha256": "db94f29a75250b86ec099bda2d61ad2be1a35db8d158e68d7e32c9dbb70adefe",
+  "sha256": "23666e688f281a2ce83f3745b5ce7d4a646f07a63351137a2e87402bc2010075",
   "events": [
     {
       "start_date": "2021-04-16",
@@ -10040,6 +10040,21 @@
     {
       "start_date": "2027-01-28",
       "end_date": "2027-01-31",
+      "title": "Predator EuroTour Men Open 2027",
+      "organizer": "EPBF",
+      "tour": "EPBF Calendar",
+      "location": "Treviso, Italy",
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": null,
+      "event_id": "5e00c1ee0ac769208b188562f8370d2dcd991f68",
+      "source": "EPBF calendar table",
+      "source_url": "https://www.epbf.com/calendar/2027/"
+    },
+    {
+      "start_date": "2027-01-28",
+      "end_date": "2027-01-31",
       "title": "Predator EuroTour Men Treviso Open 2027",
       "organizer": "EPBF",
       "tour": "EPBF Calendar",
@@ -10066,6 +10081,21 @@
       "event_id": "371f47f91f06c8d37089be5eca2b3161d219d807",
       "source": "WPA official calendar (Teamup)",
       "source_url": "https://teamup.com/ksn9rgyj4qdve54a41/events/2208397354"
+    },
+    {
+      "start_date": "2027-01-29",
+      "end_date": "2027-01-31",
+      "title": "EPBF EuroTour Women Open 2027",
+      "organizer": "EPBF",
+      "tour": "EPBF Calendar",
+      "location": "Treviso, Italy",
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": null,
+      "event_id": "4642317453747d1bb59dda64b0e0ff2a4c1b7159",
+      "source": "EPBF calendar table",
+      "source_url": "https://www.epbf.com/calendar/2027/"
     },
     {
       "start_date": "2027-01-29",
@@ -10398,6 +10428,21 @@
       "source_url": "https://teamup.com/ksn9rgyj4qdve54a41/events/2208402295"
     },
     {
+      "start_date": "2027-04-10",
+      "end_date": "2027-04-10",
+      "title": "EPBF General Assembly 2027",
+      "organizer": "EPBF",
+      "tour": "EPBF Calendar",
+      "location": "Arandelovac, Serbia",
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": null,
+      "event_id": "45a929132a9afdf4eca8db09a373795620478d65",
+      "source": "EPBF calendar table",
+      "source_url": "https://www.epbf.com/calendar/2027/"
+    },
+    {
       "start_date": "2027-04-12",
       "end_date": "2027-04-18",
       "title": "WPA Sanctioned Event",
@@ -10518,6 +10563,21 @@
       "source_url": "https://teamup.com/ksn9rgyj4qdve54a41/events/2110679487"
     },
     {
+      "start_date": "2027-05-10",
+      "end_date": "2027-05-16",
+      "title": "WPA Sanctioned Event",
+      "organizer": "WPA",
+      "tour": "WPA Calendar",
+      "location": null,
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": "10-ball",
+      "event_id": "e0a62c5a137dbeb753d2d479d8655606ff8a2e41",
+      "source": "WPA official calendar (Teamup)",
+      "source_url": "https://teamup.com/ksn9rgyj4qdve54a41/events/2216252965"
+    },
+    {
       "start_date": "2027-05-22",
       "end_date": "2027-06-04",
       "title": "PBS Events TBA",
@@ -10561,6 +10621,21 @@
       "event_id": "9ffa577e8aa76ad1879ac45a58f6b67d619ecff2",
       "source": "WPA official calendar (Teamup)",
       "source_url": "https://teamup.com/ksn9rgyj4qdve54a41/events/2029401931"
+    },
+    {
+      "start_date": "2027-06-10",
+      "end_date": "2027-06-27",
+      "title": "Predator / ET ?? Open",
+      "organizer": "EPBF",
+      "tour": "EPBF Calendar",
+      "location": null,
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": null,
+      "event_id": "2083ef1c2f4bfeb182fbbc529201bec2f123065a",
+      "source": "EPBF calendar table",
+      "source_url": "https://www.epbf.com/calendar/2027/"
     },
     {
       "start_date": "2027-06-18",
@@ -10728,6 +10803,36 @@
       "source_url": "https://teamup.com/ksn9rgyj4qdve54a41/events/2168710500"
     },
     {
+      "start_date": "2027-09-09",
+      "end_date": "2027-09-12",
+      "title": "Predator ET Men",
+      "organizer": "EPBF",
+      "tour": "EPBF Calendar",
+      "location": "St. Johann im Pongau, Austria",
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": null,
+      "event_id": "9a789e331692f7c3b305b85565242c0789f8c826",
+      "source": "EPBF calendar table",
+      "source_url": "https://www.epbf.com/calendar/2027/"
+    },
+    {
+      "start_date": "2027-09-10",
+      "end_date": "2027-09-12",
+      "title": "Predator EuroTour Women",
+      "organizer": "EPBF",
+      "tour": "EPBF Calendar",
+      "location": "St. Johann im Pongau, Austria",
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": null,
+      "event_id": "f4d10c50a8e199e1b9525923bb306ad0bedd264f",
+      "source": "EPBF calendar table",
+      "source_url": "https://www.epbf.com/calendar/2027/"
+    },
+    {
       "start_date": "2027-09-14",
       "end_date": "2027-09-21",
       "title": "Austria Pro Billiard Series",
@@ -10801,6 +10906,36 @@
       "event_id": "6ff40ed0123b2d1c0d1dd579d25b64bbc77fc053",
       "source": "WPA official calendar (Teamup)",
       "source_url": "https://teamup.com/ksn9rgyj4qdve54a41/events/2202238437"
+    },
+    {
+      "start_date": "2027-11-04",
+      "end_date": "2027-11-07",
+      "title": "Predator ET Men",
+      "organizer": "EPBF",
+      "tour": "EPBF Calendar",
+      "location": "Croatia",
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": null,
+      "event_id": "a4d4a4ae42069c016762db6270c29b49358ea378",
+      "source": "EPBF calendar table",
+      "source_url": "https://www.epbf.com/calendar/2027/"
+    },
+    {
+      "start_date": "2027-11-05",
+      "end_date": "2027-11-07",
+      "title": "Predator ET Women",
+      "organizer": "EPBF",
+      "tour": "EPBF Calendar",
+      "location": "Croatia",
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": null,
+      "event_id": "a4e43e2d7a2b1bdbb796df056d603b24053e3b8d",
+      "source": "EPBF calendar table",
+      "source_url": "https://www.epbf.com/calendar/2027/"
     },
     {
       "start_date": "2027-11-13",
