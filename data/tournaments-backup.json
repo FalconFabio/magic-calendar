@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "sha256": "23666e688f281a2ce83f3745b5ce7d4a646f07a63351137a2e87402bc2010075",
+  "sha256": "93ad907eda4e5b37edff328a4eaac7da0600a0646744a2ed385fb83bcfce8ee2",
   "events": [
     {
       "start_date": "2021-04-16",
@@ -9593,12 +9593,12 @@
       "title": "EPBF / Predator Youth Tour stop 2026",
       "organizer": "EPBF",
       "tour": "EPBF Calendar",
-      "location": "Tallin, Estonia",
+      "location": "Sofia, Bulgaria",
       "venue_name": null,
       "venue_address": null,
       "prize_fund": null,
       "discipline": null,
-      "event_id": "4d8222351614a42e389a3fcfd628c821ebdbf3c3",
+      "event_id": "219431187bda85ea86ea61bb9cc771db2d96cc38",
       "source": "EPBF calendar table",
       "source_url": "https://www.epbf.com/calendar/2026/"
     },
@@ -9608,12 +9608,12 @@
       "title": "EPBF / Predator Youth Tour stop 2026",
       "organizer": "EPBF",
       "tour": "EPBF Calendar",
-      "location": "Sofia, Bulgaria",
+      "location": "Tallin, Estonia",
       "venue_name": null,
       "venue_address": null,
       "prize_fund": null,
       "discipline": null,
-      "event_id": "219431187bda85ea86ea61bb9cc771db2d96cc38",
+      "event_id": "4d8222351614a42e389a3fcfd628c821ebdbf3c3",
       "source": "EPBF calendar table",
       "source_url": "https://www.epbf.com/calendar/2026/"
     },

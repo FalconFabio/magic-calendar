@@ -6309,7 +6309,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "5eaa6008033e686efb93b6ba92d5fafb77bac8c7": {
       "snapshot": {
@@ -6318,7 +6318,7 @@
         "end_date": "2026-11-16",
         "location": "Warschau, Poland"
       },
-      "verification": "current",
+      "verification": "archived",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -6331,7 +6331,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "fd397f6f563e1be72dc81f235c792b554b722506": {
       "snapshot": {
@@ -6342,7 +6342,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00",
+      "last_verified": "2026-12-06T10:40:47.321956+00:00",
       "last_changed": "2026-11-13T10:40:10.175581+00:00",
       "change": {
         "at": "2026-11-13T10:40:10.175581+00:00",
@@ -6367,7 +6367,7 @@
         "end_date": "2026-11-15",
         "location": "Lodz, Poland"
       },
-      "verification": "current",
+      "verification": "archived",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -6380,7 +6380,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "8625802d5725b6bc5bc5d96f65de6358fda26b08": {
       "snapshot": {
@@ -6391,7 +6391,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "5a4d39776ce1118ea129b0a933f347b08b0b37b1": {
       "snapshot": {
@@ -6402,7 +6402,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "7197fd75834bfa8e69e861b63d2afd697a5b0c57": {
       "snapshot": {
@@ -6413,7 +6413,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "731bed5b28081749617bf576ef302ecd22f5b11a": {
       "snapshot": {
@@ -6424,7 +6424,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "4d8222351614a42e389a3fcfd628c821ebdbf3c3": {
       "snapshot": {
@@ -6433,7 +6433,7 @@
         "end_date": "2026-11-21",
         "location": "Tallin, Estonia"
       },
-      "verification": "current",
+      "verification": "archived",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -6444,7 +6444,7 @@
         "end_date": "2026-11-21",
         "location": "Sofia, Bulgaria"
       },
-      "verification": "current",
+      "verification": "archived",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -6467,7 +6467,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "8e7d6fa9a6b79db7b06ee0ad1fe1c5b373ef29a6": {
       "snapshot": {
@@ -6478,7 +6478,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "0700c6f382c87c4895e8a20a32afc84ef58146b1": {
       "snapshot": {
@@ -6489,7 +6489,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "1e16d04730fcb62ca05981912d300ba3ccd66e8a": {
       "snapshot": {
@@ -6500,7 +6500,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00",
+      "last_verified": "2026-12-06T10:40:47.321956+00:00",
       "last_changed": "2026-11-13T10:40:10.175581+00:00",
       "change": {
         "at": "2026-11-13T10:40:10.175581+00:00",
@@ -6525,7 +6525,7 @@
         "end_date": "2026-11-29",
         "location": "Stockholm, Sweden"
       },
-      "verification": "current",
+      "verification": "archived",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -6538,7 +6538,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "1fb1eac32acb422a9164628b00a8e8fe001e8e35": {
       "snapshot": {
@@ -6547,7 +6547,7 @@
         "end_date": "2026-12-06",
         "location": "Golem (Kavaja), Albania"
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -6560,7 +6560,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "6504393f191bd3e5e5719c42089d7ce3566b325b": {
       "snapshot": {
@@ -6571,7 +6571,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "aade6366308b1ca99d4db2dcd1a6130d28144e26": {
       "snapshot": {
@@ -6582,7 +6582,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "b6a0d471362ed77493de679c79b63708f0fc7414": {
       "snapshot": {
@@ -6593,7 +6593,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "f0fd967e0149d8ed6b83affea64387de8180d699": {
       "snapshot": {
@@ -6604,7 +6604,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "ec1dbd6667ac9607a7d41baac793294878218f58": {
       "snapshot": {
@@ -6613,7 +6613,7 @@
         "end_date": "2026-12-12",
         "location": "Fieberbrunn, Austria"
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -6636,7 +6636,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "7cf55cc81f169a58a2a95820381627b3b59f604a": {
       "snapshot": {
@@ -6645,7 +6645,7 @@
         "end_date": "2026-12-20",
         "location": "Rome, Italy"
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -6658,7 +6658,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "f6b92c2cc89082068c8551aca882ee531e046fd9": {
       "snapshot": {
@@ -6667,7 +6667,7 @@
         "end_date": "2026-12-27",
         "location": "Riga, Latvia"
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -6680,7 +6680,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "d3ccae2e359fc5ff6c64b2c36fcebd5a852a2019": {
       "snapshot": {
@@ -6691,7 +6691,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00",
+      "last_verified": "2026-12-06T10:40:47.321956+00:00",
       "last_changed": "2026-11-13T10:40:10.175581+00:00",
       "change": {
         "at": "2026-11-13T10:40:10.175581+00:00",
@@ -6718,7 +6718,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "499b6defd0cdf8cf24976c4debe90483ede476aa": {
       "snapshot": {
@@ -6729,7 +6729,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00",
+      "last_verified": "2026-12-06T10:40:47.321956+00:00",
       "last_changed": "2026-11-13T10:40:10.175581+00:00",
       "change": {
         "at": "2026-11-13T10:40:10.175581+00:00",
@@ -6756,7 +6756,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "d4fe4083ba9e2b0d1ce0b0eafa99b034d61e9074": {
       "snapshot": {
@@ -6767,7 +6767,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "64db807a3775654f5e6f2258082981fe8dec3509": {
       "snapshot": {
@@ -6778,7 +6778,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "0f49c89db19e38ab7d0cbe2eae67fc528900dd4a": {
       "snapshot": {
@@ -6789,7 +6789,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "7fd30bb07d08986fff3b0574c4b0e10c3bc753bf": {
       "snapshot": {
@@ -6798,7 +6798,7 @@
         "end_date": "2027-01-31",
         "location": "Treviso, Italy"
       },
-      "verification": "missing",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-01T19:38:49.942643+00:00"
     },
@@ -6809,7 +6809,7 @@
         "end_date": "2027-01-31",
         "location": "Treviso, Italy"
       },
-      "verification": "missing",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-01T19:38:49.942643+00:00"
     },
@@ -6820,7 +6820,7 @@
         "end_date": "2027-02-07",
         "location": ""
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -6833,7 +6833,7 @@
       },
       "verification": "current",
       "status": "TENTATIVE",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "c3b3e4d1e0f5ebb837ee822c8c9b35a3dd77accf": {
       "snapshot": {
@@ -6842,7 +6842,7 @@
         "end_date": "2027-02-14",
         "location": "Malmö, Sweden"
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -6855,7 +6855,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "488c349e20c67de5b6fbb6fbec83d6852ce5697a": {
       "snapshot": {
@@ -6866,7 +6866,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "f8fb0fe05cd81ac3c87a6e955331754e37357a8a": {
       "snapshot": {
@@ -6877,7 +6877,7 @@
       },
       "verification": "current",
       "status": "TENTATIVE",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "927b76e2090a52cfba523dea2cd06d0f6c5ebfaa": {
       "snapshot": {
@@ -6886,7 +6886,7 @@
         "end_date": "2027-03-07",
         "location": ""
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -6899,7 +6899,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "091034bbb9e99a1be0cb232d4158b32207150ed9": {
       "snapshot": {
@@ -6908,7 +6908,7 @@
         "end_date": "2027-03-28",
         "location": "Rankweil, Austria"
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -6921,7 +6921,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "7c6f0becef24e902ea6c40d7a24184ee8006b3ee": {
       "snapshot": {
@@ -6930,7 +6930,7 @@
         "end_date": "2027-04-04",
         "location": "Arandelovac, Serbia"
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -6943,7 +6943,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "dead4612d3a9516beb1052c40bc7ad9b13b5380b": {
       "snapshot": {
@@ -6954,7 +6954,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00",
+      "last_verified": "2026-12-06T10:40:47.321956+00:00",
       "last_changed": "2026-11-13T10:40:10.175581+00:00",
       "change": {
         "at": "2026-11-13T10:40:10.175581+00:00",
@@ -6979,7 +6979,7 @@
         "end_date": "2027-04-16",
         "location": "Arandelovac, Serbia"
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -7014,7 +7014,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "ee1cf729c403c9f09c9a6bc9096ba795b8727bdc": {
       "snapshot": {
@@ -7025,7 +7025,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "503b955b9900e1849dad1be81307904290470e1d": {
       "snapshot": {
@@ -7034,7 +7034,7 @@
         "end_date": "2027-05-02",
         "location": ""
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -7047,7 +7047,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "df160a5933d8ad70e761c5382c1e3a6889741a97": {
       "snapshot": {
@@ -7058,7 +7058,7 @@
       },
       "verification": "current",
       "status": "TENTATIVE",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "24ae1fc052bfeff1e32fe0ed8425027222005bab": {
       "snapshot": {
@@ -7067,7 +7067,7 @@
         "end_date": "2027-06-06",
         "location": ""
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -7080,7 +7080,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "e58242ba5426abc8e30e90be29b4be6da8e5efed": {
       "snapshot": {
@@ -7091,7 +7091,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "9b5dbcb5d3fabbfdb4c18214a08c68831e9da664": {
       "snapshot": {
@@ -7100,7 +7100,7 @@
         "end_date": "2027-07-18",
         "location": "Podcetrtek, Slovenia"
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -7113,7 +7113,7 @@
       },
       "verification": "current",
       "status": "TENTATIVE",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "68aab5634a11dd8aa3e55b17f2f4316ed7116fe1": {
       "snapshot": {
@@ -7124,7 +7124,7 @@
       },
       "verification": "current",
       "status": "TENTATIVE",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "529db21f4e76d0d3238f4964a7131cf5c71a566b": {
       "snapshot": {
@@ -7133,7 +7133,7 @@
         "end_date": "2027-08-01",
         "location": "Bergisch Gladbach, Germany"
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -7146,7 +7146,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "831772bbf66104b290572a928774cbde79f048dd": {
       "snapshot": {
@@ -7155,7 +7155,7 @@
         "end_date": "2027-08-08",
         "location": "Rankweil, Austria"
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -7166,7 +7166,7 @@
         "end_date": "2027-09-05",
         "location": ""
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -7179,7 +7179,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "a5edf0dd89c999bf7be1923d9e7c675479c89cc4": {
       "snapshot": {
@@ -7188,7 +7188,7 @@
         "end_date": "2027-10-03",
         "location": ""
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -7201,7 +7201,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "6ff40ed0123b2d1c0d1dd579d25b64bbc77fc053": {
       "snapshot": {
@@ -7212,7 +7212,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "c2e4d7b1facac42a00c0007dd7942b4e877e6b0f": {
       "snapshot": {
@@ -7221,7 +7221,7 @@
         "end_date": "2027-11-14",
         "location": ""
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -7234,7 +7234,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "6eae2f89f554129c4aa687d31a80143919dd32a8": {
       "snapshot": {
@@ -7245,7 +7245,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "6a01cf6e1c4522f09f3b8a0f382253612d5e363b": {
       "snapshot": {
@@ -7256,7 +7256,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "6085765789e895cc62174f2613629b7438f89266": {
       "snapshot": {
@@ -7267,7 +7267,7 @@
       },
       "verification": "current",
       "status": "TENTATIVE",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "1214f35223e36c75e7f5077e102959b514e6d7e0": {
       "snapshot": {
@@ -7278,7 +7278,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "d69d85a4c598ef8eaca4fea22ce19d0e0df374d7": {
       "snapshot": {
@@ -7289,7 +7289,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "b3fceb5cdff61825b4e0e09c38691db12473d77e": {
       "snapshot": {
@@ -7300,7 +7300,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "fc04531c8266616a0ed2d44baa81e2e367e304b6": {
       "snapshot": {
@@ -7311,7 +7311,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "a099d8bb19aad8665387c45c5ed523501600fa4a": {
       "snapshot": {
@@ -7320,7 +7320,7 @@
         "end_date": "2027-11-10",
         "location": "Nothern Ireland"
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -7333,7 +7333,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "12bc5dc1c21a449d34ec8132138d2977f2c36a64": {
       "snapshot": {
@@ -7344,7 +7344,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "90d770f71f8970f150978ff8c5ed15e96f7888d8": {
       "snapshot": {
@@ -7355,7 +7355,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "10dfa61c00f71c4b46c7b667180134a8d10b1c3a": {
       "snapshot": {
@@ -7366,7 +7366,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "07db786d0fde7ab456cbf6dcdf350502d83dfca4": {
       "snapshot": {
@@ -7377,7 +7377,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "ca4131cdddbe12079ff72eccbd6fa1634856ae2e": {
       "snapshot": {
@@ -7388,7 +7388,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "8154880161267a675c74f9e73120752f14744619": {
       "snapshot": {
@@ -7399,7 +7399,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "b68052c1d13714c3e0b3e488afa8031798e9c1b5": {
       "snapshot": {
@@ -7410,7 +7410,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00",
+      "last_verified": "2026-12-06T10:40:47.321956+00:00",
       "last_changed": "2026-11-25T11:30:39.017128+00:00",
       "change": {
         "at": "2026-11-25T11:30:39.017128+00:00",
@@ -7437,7 +7437,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "996e7569130243a0677a32d66fb463cb0325fcb6": {
       "snapshot": {
@@ -7448,7 +7448,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "975c2c4ada20d83ee7f6ecffb4a7410a13e211a5": {
       "snapshot": {
@@ -7459,7 +7459,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "09fbc494b4a4a83251d781f50ae746f51a6e3a44": {
       "snapshot": {
@@ -7470,7 +7470,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "5241709fca3a3912a5ecaff6f6d6224ee1e398e0": {
       "snapshot": {
@@ -7481,7 +7481,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "d59ad1201b62041cc30fa0537e17865aeb260be8": {
       "snapshot": {
@@ -7492,7 +7492,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "5e00c1ee0ac769208b188562f8370d2dcd991f68": {
       "snapshot": {
@@ -7501,7 +7501,7 @@
         "end_date": "2027-01-31",
         "location": "Treviso, Italy"
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -7512,7 +7512,7 @@
         "end_date": "2027-01-31",
         "location": "Treviso, Italy"
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -7523,7 +7523,7 @@
         "end_date": "2027-04-10",
         "location": "Arandelovac, Serbia"
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -7536,7 +7536,7 @@
       },
       "verification": "current",
       "status": "",
-      "last_verified": "2026-12-05T10:58:00.840597+00:00"
+      "last_verified": "2026-12-06T10:40:47.321956+00:00"
     },
     "2083ef1c2f4bfeb182fbbc529201bec2f123065a": {
       "snapshot": {
@@ -7545,7 +7545,7 @@
         "end_date": "2027-06-27",
         "location": ""
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -7556,7 +7556,7 @@
         "end_date": "2027-09-12",
         "location": "St. Johann im Pongau, Austria"
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -7567,7 +7567,7 @@
         "end_date": "2027-09-12",
         "location": "St. Johann im Pongau, Austria"
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -7578,7 +7578,7 @@
         "end_date": "2027-11-07",
         "location": "Croatia"
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     },
@@ -7589,7 +7589,7 @@
         "end_date": "2027-11-07",
         "location": "Croatia"
       },
-      "verification": "current",
+      "verification": "stale",
       "status": "",
       "last_verified": "2026-12-05T10:58:00.840597+00:00"
     }
@@ -8498,8 +8498,28 @@
       "detail": "WPA 2026: 1 invalid event record(s) skipped"
     },
     {
+      "source": "EPBF 2026",
+      "message": "EPBF 2026 : collecte indisponible ou incomplète ; données précédentes conservées.",
+      "detail": "EPBF 2026: https://www.epbf.com/calendar/2026/: HTTPSConnectionPool(host='www.epbf.com', port=443): Read timed out. (read timeout=20)"
+    },
+    {
+      "source": "EPBF 2027",
+      "message": "EPBF 2027 : collecte indisponible ou incomplète ; données précédentes conservées.",
+      "detail": "EPBF 2027: https://www.epbf.com/calendar/2027/: HTTPSConnectionPool(host='www.epbf.com', port=443): Read timed out. (read timeout=20)"
+    },
+    {
+      "source": "EPBF 2028",
+      "message": "EPBF 2028 : collecte indisponible ou incomplète ; données précédentes conservées.",
+      "detail": "EPBF 2028: www.epbf.com: requests paused for this run after repeated failures"
+    },
+    {
+      "source": "EPBF 2029",
+      "message": "EPBF 2029 : collecte indisponible ou incomplète ; données précédentes conservées.",
+      "detail": "EPBF 2029: www.epbf.com: requests paused for this run after repeated failures"
+    },
+    {
       "source": "missing-events",
-      "message": "4 événement(s) à reconfirmer : absents de la dernière collecte."
+      "message": "2 événement(s) à reconfirmer : absents de la dernière collecte."
     }
   ]
 }
