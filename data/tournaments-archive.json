@@ -9720,6 +9720,21 @@
       "event_id": "e65cc73a8fff9b276f709be2971600e50292762b",
       "source": "WPA official calendar (Teamup)",
       "source_url": "https://teamup.com/ksn9rgyj4qdve54a41/events/1953388993"
+    },
+    {
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-06",
+      "title": "EPBF / Predator Youth Tour stop 2026",
+      "organizer": "EPBF",
+      "tour": "EPBF Calendar",
+      "location": "Golem (Kavaja), Albania",
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": null,
+      "event_id": "1fb1eac32acb422a9164628b00a8e8fe001e8e35",
+      "source": "EPBF calendar table",
+      "source_url": "https://www.epbf.com/calendar/2026/"
     }
   ]
 }
