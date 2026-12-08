@@ -9735,6 +9735,36 @@
       "event_id": "1fb1eac32acb422a9164628b00a8e8fe001e8e35",
       "source": "EPBF calendar table",
       "source_url": "https://www.epbf.com/calendar/2026/"
+    },
+    {
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-07",
+      "title": "Mezz Sevilla Open",
+      "organizer": "Matchroom",
+      "tour": "WNT (Ranking)",
+      "location": "X-United Billiard Club, Sevilla, Spain",
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": "$58,000",
+      "discipline": null,
+      "event_id": "198f9b2cca91d5805b026e0ed1e535de60b9dffa",
+      "source": "Matchroom schedule",
+      "source_url": "https://worldnineballtour.com/events/mezz-sevilla-open/"
+    },
+    {
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-07",
+      "title": "Mezz Sevilla Open",
+      "organizer": "WPA",
+      "tour": "WPA Calendar",
+      "location": "Sevilla, Spain",
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": "9-ball",
+      "event_id": "6504393f191bd3e5e5719c42089d7ce3566b325b",
+      "source": "WPA official calendar (Teamup)",
+      "source_url": "https://teamup.com/ksn9rgyj4qdve54a41/events/2194873433"
     }
   ]
 }
