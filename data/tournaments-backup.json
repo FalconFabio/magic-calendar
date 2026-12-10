@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "sha256": "23666e688f281a2ce83f3745b5ce7d4a646f07a63351137a2e87402bc2010075",
+  "sha256": "6fedb0edf62930f959ca1dabf4281c0af257897bbe6e5da53e5b88c807c70ddf",
   "events": [
     {
       "start_date": "2021-04-16",
@@ -10519,15 +10519,15 @@
     },
     {
       "start_date": "2027-04-26",
-      "end_date": "2027-05-02",
-      "title": "WPA Sanctioned Event",
+      "end_date": "2027-05-04",
+      "title": "India Open 9-Ball Championship",
       "organizer": "WPA",
       "tour": "WPA Calendar",
       "location": "TBC",
       "venue_name": null,
       "venue_address": null,
       "prize_fund": null,
-      "discipline": "10-ball",
+      "discipline": "9-ball",
       "event_id": "ee1cf729c403c9f09c9a6bc9096ba795b8727bdc",
       "source": "WPA official calendar (Teamup)",
       "source_url": "https://teamup.com/ksn9rgyj4qdve54a41/events/2194861846"
