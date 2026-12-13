@@ -9765,6 +9765,21 @@
       "event_id": "6504393f191bd3e5e5719c42089d7ce3566b325b",
       "source": "WPA official calendar (Teamup)",
       "source_url": "https://teamup.com/ksn9rgyj4qdve54a41/events/2194873433"
+    },
+    {
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "title": "EPBF / Predator Youth Tour stop 2026",
+      "organizer": "EPBF",
+      "tour": "EPBF Calendar",
+      "location": "Fieberbrunn, Austria",
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": null,
+      "event_id": "ec1dbd6667ac9607a7d41baac793294878218f58",
+      "source": "EPBF calendar table",
+      "source_url": "https://www.epbf.com/calendar/2026/"
     }
   ]
 }
