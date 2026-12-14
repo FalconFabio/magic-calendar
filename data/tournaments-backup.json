@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "sha256": "6fedb0edf62930f959ca1dabf4281c0af257897bbe6e5da53e5b88c807c70ddf",
+  "sha256": "0cc4dbaedd3e2431dd788e710d3d0d5b88d5609c89df52335e10f5cdea715440",
   "events": [
     {
       "start_date": "2021-04-16",
@@ -9997,7 +9997,7 @@
       "end_date": "2027-01-20",
       "title": "World Grand Prix",
       "organizer": "Matchroom",
-      "tour": "WNT (Major)",
+      "tour": "WNT",
       "location": "Fira Barcelona Gran Via, Barcelona",
       "venue_name": null,
       "venue_address": null,
@@ -10252,7 +10252,7 @@
       "end_date": "2027-03-14",
       "title": "2027 Roobet European Open Pool Championship",
       "organizer": "Matchroom",
-      "tour": "WNT (Major)",
+      "tour": "WNT",
       "location": "Hotel Hills, Sarajevo",
       "venue_name": null,
       "venue_address": null,
@@ -10462,7 +10462,7 @@
       "end_date": "2027-04-24",
       "title": "2027 World Cup of Pool",
       "organizer": "Matchroom",
-      "tour": "WNT (Blue Ribbon)",
+      "tour": "WNT (Invitational)",
       "location": "Caribe Royale Resort, Orlando, Florida",
       "venue_name": null,
       "venue_address": null,
@@ -10747,7 +10747,7 @@
       "end_date": "2027-08-08",
       "title": "Florida Open Pool Championship",
       "organizer": "Matchroom",
-      "tour": "WNT (Major)",
+      "tour": "WNT",
       "location": "Caribe Royale, Orlando, Florida, USA",
       "venue_name": null,
       "venue_address": null,
