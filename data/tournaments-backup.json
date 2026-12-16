@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "sha256": "0cc4dbaedd3e2431dd788e710d3d0d5b88d5609c89df52335e10f5cdea715440",
+  "sha256": "df0741f36a61bcde70913ce0b383533a2876a6448a3fdbf8bd07bc9a4b7bd836",
   "events": [
     {
       "start_date": "2021-04-16",
@@ -9859,6 +9859,21 @@
     },
     {
       "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "title": "EPBF / Predator Youth Tour stop 2026",
+      "organizer": "EPBF",
+      "tour": "EPBF Calendar",
+      "location": "Plovdiv, Bulgaria",
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": null,
+      "event_id": "d42f932367b3bb6434155f33778baf78318d7000",
+      "source": "EPBF calendar table",
+      "source_url": "https://www.epbf.com/calendar/2026/"
+    },
+    {
+      "start_date": "2026-12-19",
       "end_date": "2026-12-20",
       "title": "EPBF / Predator Youth Tour stop 2026",
       "organizer": "EPBF",
@@ -9946,6 +9961,21 @@
       "event_id": "5241709fca3a3912a5ecaff6f6d6224ee1e398e0",
       "source": "Matchroom schedule",
       "source_url": "https://worldnineballtour.com/events/wnt-nxtgen-taipei-2027/"
+    },
+    {
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "title": "EPBF Predator Youth Tour Final stop",
+      "organizer": "EPBF",
+      "tour": "EPBF Calendar",
+      "location": "Zagreb, Croatia",
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": null,
+      "event_id": "68fa58fc7715788c8477e88632c6dfad6cd0272c",
+      "source": "EPBF calendar table",
+      "source_url": "https://www.epbf.com/calendar/2027/"
     },
     {
       "start_date": "2027-01-12",
@@ -10109,6 +10139,21 @@
       "prize_fund": null,
       "discipline": null,
       "event_id": "8e7ed1a046171ad860927cee3520af3a904a6bd6",
+      "source": "EPBF calendar table",
+      "source_url": "https://www.epbf.com/calendar/2027/"
+    },
+    {
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-31",
+      "title": "EPBF Predator Youth Tour Masters 2026",
+      "organizer": "EPBF",
+      "tour": "EPBF Calendar",
+      "location": "Treviso, Italy",
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": null,
+      "event_id": "4493b18a0164f7e0a4449fbea3fdc693870065ae",
       "source": "EPBF calendar table",
       "source_url": "https://www.epbf.com/calendar/2027/"
     },
