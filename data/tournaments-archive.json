@@ -9825,6 +9825,21 @@
       "event_id": "ec1dbd6667ac9607a7d41baac793294878218f58",
       "source": "EPBF calendar table",
       "source_url": "https://www.epbf.com/calendar/2026/"
+    },
+    {
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "title": "EPBF / Predator Youth Tour stop 2026",
+      "organizer": "EPBF",
+      "tour": "EPBF Calendar",
+      "location": "Plovdiv, Bulgaria",
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": null,
+      "event_id": "d42f932367b3bb6434155f33778baf78318d7000",
+      "source": "EPBF calendar table",
+      "source_url": "https://www.epbf.com/calendar/2026/"
     }
   ]
 }
