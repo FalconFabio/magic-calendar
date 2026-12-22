@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "sha256": "df0741f36a61bcde70913ce0b383533a2876a6448a3fdbf8bd07bc9a4b7bd836",
+  "sha256": "22adde7e73d52064f5b6dd6ae0f4fdc55d57e780ca841e373b088a2d12d5a6b7",
   "events": [
     {
       "start_date": "2021-04-16",
@@ -9593,12 +9593,12 @@
       "title": "EPBF / Predator Youth Tour stop 2026",
       "organizer": "EPBF",
       "tour": "EPBF Calendar",
-      "location": "Tallin, Estonia",
+      "location": "Sofia, Bulgaria",
       "venue_name": null,
       "venue_address": null,
       "prize_fund": null,
       "discipline": null,
-      "event_id": "4d8222351614a42e389a3fcfd628c821ebdbf3c3",
+      "event_id": "219431187bda85ea86ea61bb9cc771db2d96cc38",
       "source": "EPBF calendar table",
       "source_url": "https://www.epbf.com/calendar/2026/"
     },
@@ -9608,12 +9608,12 @@
       "title": "EPBF / Predator Youth Tour stop 2026",
       "organizer": "EPBF",
       "tour": "EPBF Calendar",
-      "location": "Sofia, Bulgaria",
+      "location": "Tallin, Estonia",
       "venue_name": null,
       "venue_address": null,
       "prize_fund": null,
       "discipline": null,
-      "event_id": "219431187bda85ea86ea61bb9cc771db2d96cc38",
+      "event_id": "4d8222351614a42e389a3fcfd628c821ebdbf3c3",
       "source": "EPBF calendar table",
       "source_url": "https://www.epbf.com/calendar/2026/"
     },
@@ -10338,6 +10338,21 @@
       "source_url": "https://teamup.com/ksn9rgyj4qdve54a41/events/2160528263"
     },
     {
+      "start_date": "2027-03-17",
+      "end_date": "2027-03-21",
+      "title": "TBA",
+      "organizer": "WPA",
+      "tour": "WPA Calendar",
+      "location": null,
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": "9-ball",
+      "event_id": "89796d3ae2f1093e81783e1a3d46a47dbd70cfa9",
+      "source": "WPA official calendar (Teamup)",
+      "source_url": "https://teamup.com/ksn9rgyj4qdve54a41/events/2226645264"
+    },
+    {
       "start_date": "2027-03-26",
       "end_date": "2027-03-28",
       "title": "Int. Bunny Open Austria (2027.002)",
@@ -10623,6 +10638,21 @@
       "source_url": "https://teamup.com/ksn9rgyj4qdve54a41/events/2216252965"
     },
     {
+      "start_date": "2027-05-12",
+      "end_date": "2027-05-16",
+      "title": "TBA",
+      "organizer": "WPA",
+      "tour": "WPA Calendar",
+      "location": null,
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": "9-ball",
+      "event_id": "240725637e45667a08fa6b8c1c5ca941b243ffc0",
+      "source": "WPA official calendar (Teamup)",
+      "source_url": "https://teamup.com/ksn9rgyj4qdve54a41/events/2226645826"
+    },
+    {
       "start_date": "2027-05-22",
       "end_date": "2027-06-04",
       "title": "PBS Events TBA",
@@ -10696,6 +10726,21 @@
       "event_id": "e58242ba5426abc8e30e90be29b4be6da8e5efed",
       "source": "WPA official calendar (Teamup)",
       "source_url": "https://teamup.com/ksn9rgyj4qdve54a41/events/2198835901"
+    },
+    {
+      "start_date": "2027-06-30",
+      "end_date": "2027-07-04",
+      "title": "TBA",
+      "organizer": "WPA",
+      "tour": "WPA Calendar",
+      "location": null,
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": "9-ball",
+      "event_id": "a55a1f57059ca93e1eee5e8c52b16f12d9ef18f8",
+      "source": "WPA official calendar (Teamup)",
+      "source_url": "https://teamup.com/ksn9rgyj4qdve54a41/events/2226646806"
     },
     {
       "start_date": "2027-07-10",
@@ -10816,6 +10861,21 @@
       "event_id": "831772bbf66104b290572a928774cbde79f048dd",
       "source": "EPBF calendar table",
       "source_url": "https://www.epbf.com/calendar/2027/"
+    },
+    {
+      "start_date": "2027-08-25",
+      "end_date": "2027-08-29",
+      "title": "TBA",
+      "organizer": "WPA",
+      "tour": "WPA Calendar",
+      "location": null,
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": "9-ball",
+      "event_id": "f0e1f2fe9903939835c920c8af10ae4950b502ec",
+      "source": "WPA official calendar (Teamup)",
+      "source_url": "https://teamup.com/ksn9rgyj4qdve54a41/events/2226647524"
     },
     {
       "start_date": "2027-09-04",
@@ -10981,6 +11041,21 @@
       "event_id": "a4e43e2d7a2b1bdbb796df056d603b24053e3b8d",
       "source": "EPBF calendar table",
       "source_url": "https://www.epbf.com/calendar/2027/"
+    },
+    {
+      "start_date": "2027-11-10",
+      "end_date": "2027-11-14",
+      "title": "TBA",
+      "organizer": "WPA",
+      "tour": "WPA Calendar",
+      "location": null,
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": "9-ball",
+      "event_id": "29a7979b449195ffaf791cf49bd2f7e85d7aacb3",
+      "source": "WPA official calendar (Teamup)",
+      "source_url": "https://teamup.com/ksn9rgyj4qdve54a41/events/2226648128"
     },
     {
       "start_date": "2027-11-13",
