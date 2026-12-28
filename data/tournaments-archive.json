@@ -9885,6 +9885,21 @@
       "event_id": "d42f932367b3bb6434155f33778baf78318d7000",
       "source": "EPBF calendar table",
       "source_url": "https://www.epbf.com/calendar/2026/"
+    },
+    {
+      "start_date": "2026-12-27",
+      "end_date": "2026-12-27",
+      "title": "EPBF / Predator Youth Tour stop 2026",
+      "organizer": "EPBF",
+      "tour": "EPBF Calendar",
+      "location": "Riga, Latvia",
+      "venue_name": null,
+      "venue_address": null,
+      "prize_fund": null,
+      "discipline": null,
+      "event_id": "f6b92c2cc89082068c8551aca882ee531e046fd9",
+      "source": "EPBF calendar table",
+      "source_url": "https://www.epbf.com/calendar/2026/"
     }
   ]
 }
